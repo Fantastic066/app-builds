@@ -1,8 +1,18 @@
 {
-  "updated": "2026-11-30 22:57:43",
+  "updated": "2026-11-30 23:52:29",
   "apps": {
     "GBox": {
       "builds": [
+        {
+          "id": "20261130-235229-1e291bb-XLDQT",
+          "file": "builds/GBox/20261130-235229-1e291bb-XLDQT.ipa",
+          "manifest": "builds/GBox/20261130-235229-1e291bb-XLDQT.plist",
+          "version": "5.2.5",
+          "build": "5.2.5",
+          "bundle_id": "com.tf06.gbx",
+          "note": "下载完成落盘校验：文件缺失时明确报错并输出诊断日志",
+          "time": "2026-11-30 23:52:29"
+        },
         {
           "id": "20261130-225742-1e291bb-Rmay7",
           "file": "builds/GBox/20261130-225742-1e291bb-Rmay7.ipa",
