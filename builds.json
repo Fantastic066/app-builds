@@ -1,8 +1,18 @@
 {
-  "updated": "2026-11-21 19:16:31",
+  "updated": "2026-11-30 22:57:43",
   "apps": {
     "GBox": {
       "builds": [
+        {
+          "id": "20261130-225742-1e291bb-Rmay7",
+          "file": "builds/GBox/20261130-225742-1e291bb-Rmay7.ipa",
+          "manifest": "builds/GBox/20261130-225742-1e291bb-Rmay7.plist",
+          "version": "5.2.5",
+          "build": "5.2.5",
+          "bundle_id": "com.tf06.gbx",
+          "note": "修复下载完成后按钮未变为安装的问题，增加落盘失败提示",
+          "time": "2026-11-30 22:57:43"
+        },
         {
           "id": "20261121-191631-a2bfdf7-19SYY",
           "file": "builds/GBox/20261121-191631-a2bfdf7-19SYY.ipa",
