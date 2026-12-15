@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03 14:45:18",
+  "updated": "2026-12-15 15:40:04",
   "apps": {
     "GBox": {
       "builds": [
@@ -424,6 +424,20 @@
           "bundle_id": "com.we.TCG",
           "note": "Swap tab icons: layers for Decks, new heart outline for Collection",
           "time": "2026-10-21 11:57:04"
+        }
+      ]
+    },
+    "GBoxES": {
+      "builds": [
+        {
+          "id": "20261215-154003-3843c1b-dytg5",
+          "file": "builds/GBoxES/20261215-154003-3843c1b-dytg5.ipa",
+          "manifest": "builds/GBoxES/20261215-154003-3843c1b-dytg5.plist",
+          "version": "6.3.5",
+          "build": "635",
+          "bundle_id": "com.nes.gbox",
+          "note": "修复源列表/证书列表左滑抖动、源刷新描述不更新",
+          "time": "2026-12-15 15:40:04"
         }
       ]
     }
