@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15 15:40:04",
+  "updated": "2026-12-15 17:58:57",
   "apps": {
     "GBox": {
       "builds": [
@@ -429,6 +429,16 @@
     },
     "GBoxES": {
       "builds": [
+        {
+          "id": "20261215-175857-f93da4a-yM0Dn",
+          "file": "builds/GBoxES/20261215-175857-f93da4a-yM0Dn.ipa",
+          "manifest": "builds/GBoxES/20261215-175857-f93da4a-yM0Dn.plist",
+          "version": "6.3.5",
+          "build": "635",
+          "bundle_id": "com.nes.gbox",
+          "note": "后台下载+签名/安装 Live Activity+左滑抖动修复",
+          "time": "2026-12-15 17:58:57"
+        },
         {
           "id": "20261215-154003-3843c1b-dytg5",
           "file": "builds/GBoxES/20261215-154003-3843c1b-dytg5.ipa",
